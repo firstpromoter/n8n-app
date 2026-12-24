@@ -42,7 +42,8 @@ For self-hosted n8n instances, you can install directly via the web interface:
 
 The FirstPromoter node requires verification to be available on n8n Cloud. n8n Cloud supports a select group of verified community nodes included in their official catalog.
 
->**Current Status**: Until the node is verified and included in the Cloud-available catalog, use self-hosted n8n (local or Docker) with any installation methods above.
+>**Current Status**: We have previous verified node version valiable in Cloud catalog. You can also use self-hosted n8n (local or Docker) with any installation methods above.
+
 
 ## 🔧 Verify Installation
 
